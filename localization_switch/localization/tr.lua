@@ -535,7 +535,7 @@ return {
                 },
             },
             j_blueprint={
-                name="Şablon",
+                name="Taslak",
                 text={
                     "Sağındaki {C:attention}Joker{}'in",
                     "özelliğini kopyalar",
@@ -565,7 +565,7 @@ return {
                     "özelliğini kopyalar",
                 },
                 unlock={
-                    "Bir {E:1,C:attention}Royal Floş{} oyna",
+                    "Bir {E:1,C:attention}Royal Floş{} çıkar",
                 },
             },
             j_bull={
